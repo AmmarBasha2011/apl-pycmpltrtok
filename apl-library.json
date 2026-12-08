@@ -1,0 +1,20 @@
+{
+  "name": "pycmpltrtok",
+  "package": "PyCmpltrtok",
+  "version": "1.0.0",
+  "title": "مكتبة pycmpltrtok للغة APL",
+  "description": "مكتبة pycmpltrtok للغة APL. كلمات عربية للغة APL تلف حزمة PyCmpltrtok.",
+  "entry": "pycmpltrtok_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyCmpltrtok"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycmpltrtok"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycmpltrtok"
+}
